@@ -73,7 +73,7 @@ jobs:
           fi
 
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           # On pull requests, the exact commit that triggered the run, not GitHub's detached
           # merge commit: this builds the PR's own head, as Vercel's Git integration did.
@@ -93,7 +93,7 @@ jobs:
           HEAD_REF: ${{ github.head_ref }}
         run: git checkout -B "$HEAD_REF"
 
-      - uses: pnpm/setup@v3
+      - uses: pnpm/setup@v3.2.0
         with:
           cache: true
 
