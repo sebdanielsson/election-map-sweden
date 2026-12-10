@@ -23,11 +23,11 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       # Installs pnpm from devEngines.packageManager, Node from devEngines.runtime,
       # and runs pnpm install — so the versions live in package.json, not here.
-      - uses: pnpm/setup@v3
+      - uses: pnpm/setup@v3.2.0
         with:
           cache: true
 
