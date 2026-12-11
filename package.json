@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",
-    "mapbox-gl": "^3.36.1",
+    "mapbox-gl": "^3.37.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
